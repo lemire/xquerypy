@@ -41,7 +41,7 @@ Vérifiez l'installation :
 uv --version
 ```
 
-Clonez ou téléchargez ce dépôt, puis naviguez vers le répertoire du projet.
+Clonez ou [téléchargez ce dépôt](https://github.com/lemire/xquerypy/archive/refs/heads/main.zip), puis naviguez vers le répertoire du projet.
 
 ## Usage
 
