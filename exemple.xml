@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <item>
+    <name>Apple</name>
+    <price>15</price>
+  </item>
+  <item>
+    <name>Banana</name>
+    <price>5</price>
+  </item>
+  <item>
+    <name>Cherry</name>
+    <price>20</price>
+  </item>
+  <item>
+    <name>Date</name>
+    <price>12</price>
+  </item>
+</root>
